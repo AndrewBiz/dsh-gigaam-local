@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GigaAM-v4 local recognition",
+    "description": "Adds GigaAM-v4 Russian and English speech recognition to Voice Input. The first preparation installs an isolated Python runtime and downloads the pinned model; audio stays on this computer."
+  }
+}

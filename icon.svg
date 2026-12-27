@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="13" y="5.5" width="10" height="16" rx="5" fill="url(#gigaam-mic-fill)" />
+  <path d="M8.5 16.5v1.25a9.5 9.5 0 0 0 19 0V16.5" stroke="url(#gigaam-mic-fill)" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M18 27.25V31M13.25 31h9.5" stroke="url(#gigaam-mic-fill)" stroke-width="2.5" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="gigaam-mic-fill" x1="8" y1="6" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4C6FEA" />
+      <stop offset="1" stop-color="#269C98" />
+    </linearGradient>
+  </defs>
+</svg>
